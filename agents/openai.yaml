@@ -1,0 +1,8 @@
+interface:
+  display_name: "漏洞猎手工作台"
+  short_description: "支持 SRC 漏洞挖掘的中文类型分流与报告"
+  brand_color: "#B42318"
+  default_prompt: "使用 $vuln-scout-workbench 按 SRC 规则对这个授权目标进行漏洞类型分流，并整理最小验证路径和报告证据。"
+
+policy:
+  allow_implicit_invocation: true
